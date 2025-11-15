@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadMind Driver - تسجيل الدخول</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-bar">
+      <div class="app-bar-content">
+        <div class="app-logo">LoadMind Driver</div>
+      </div>
+    </div>
+    
+    <div class="main-content" style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - 60px);">
+      <div class="card" style="max-width: 400px; width: 100%;">
+        <h2 class="card-title" style="text-align: center; margin-bottom: 24px;">تسجيل الدخول</h2>
+        
+        <form id="login-form">
+          <div class="form-group">
+            <label class="form-label">رقم الجوال أو البريد الإلكتروني</label>
+            <input type="text" class="form-input" placeholder="أدخل رقم الجوال أو البريد" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">كلمة المرور</label>
+            <input type="password" class="form-input" placeholder="أدخل كلمة المرور" required>
+          </div>
+          
+          <div class="checkbox-group">
+            <input type="checkbox" id="remember" class="checkbox">
+            <label for="remember">تذكرني في هذا الجهاز</label>
+          </div>
+          
+          <button type="submit" class="btn btn-primary btn-block">تسجيل الدخول</button>
+        </form>
+        
+        <div style="text-align: center; margin-top: 16px;">
+          <a href="#" style="color: var(--accent-color); text-decoration: none; font-size: 14px;">
+            نسيت كلمة المرور؟
+          </a>
+        </div>
+        
+        <p class="text-secondary" style="text-align: center; margin-top: 24px; font-size: 12px;">
+          يتم مزامنة بياناتك مع نظام LoadMind للشركة
+        </p>
+      </div>
+    </div>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+

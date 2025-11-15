@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadMind Driver - تفاصيل الطلب</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-bar">
+      <div class="app-bar-content">
+        <a href="home.html" style="text-decoration: none; color: inherit;">←</a>
+        <div class="page-title">تفاصيل الطلب</div>
+        <div style="width: 24px;"></div>
+      </div>
+    </div>
+    
+    <div class="main-content">
+      <!-- Order Header -->
+      <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <div>
+            <h2 style="font-size: 20px; margin-bottom: 4px;">الطلب #1234</h2>
+            <p class="text-secondary">شركة التقنية الحديثة</p>
+          </div>
+          <span class="status-chip in-progress">في الطريق</span>
+        </div>
+      </div>
+      
+      <!-- Customer Info -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">معلومات العميل</div>
+        </div>
+        <div style="line-height: 2;">
+          <div><strong>الاسم:</strong> شركة التقنية الحديثة</div>
+          <div><strong>الهاتف:</strong> <a href="tel:+966501234567" style="color: var(--accent-color);">+966 50 123 4567</a></div>
+          <div><strong>البريد:</strong> info@techcompany.sa</div>
+        </div>
+      </div>
+      
+      <!-- Locations -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">المواقع</div>
+        </div>
+        <div style="margin-bottom: 16px;">
+          <div style="display: flex; align-items: start; gap: 12px; margin-bottom: 16px;">
+            <div style="font-size: 24px;">📦</div>
+            <div style="flex: 1;">
+              <div style="font-weight: 600; margin-bottom: 4px;">موقع التحميل</div>
+              <div class="text-secondary">مستودع LoadMind الرئيسي، طريق الملك فهد، الرياض</div>
+            </div>
+          </div>
+          <div style="display: flex; align-items: start; gap: 12px;">
+            <div style="font-size: 24px;">📍</div>
+            <div style="flex: 1;">
+              <div style="font-weight: 600; margin-bottom: 4px;">موقع التسليم</div>
+              <div class="text-secondary">منطقة الصناعية، شارع التقنية، الرياض</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Order Details -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">تفاصيل الطلب</div>
+        </div>
+        <div style="line-height: 2;">
+          <div><strong>الوقت المتوقع:</strong> 09:00 صباحًا</div>
+          <div><strong>الوزن التقريبي:</strong> 250 كجم</div>
+          <div><strong>عدد القطع:</strong> 15 قطعة</div>
+          <div><strong>نوع الشحنة:</strong> أجهزة إلكترونية</div>
+        </div>
+      </div>
+      
+      <!-- Notes -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">ملاحظات خاصة</div>
+        </div>
+        <p class="text-secondary">
+          يرجى التأكد من وجود شخص مسؤول لاستلام البضاعة. التوقيع مطلوب عند التسليم.
+        </p>
+      </div>
+      
+      <!-- Action Buttons -->
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 20px;">
+        <button class="btn btn-accent btn-block" onclick="startTrip(1234)">بدء الرحلة</button>
+        <a href="map.html" class="btn btn-primary btn-block">فتح الخريطة</a>
+        <a href="proof.html" class="btn btn-block" style="background: var(--success-color);">إثبات التسليم</a>
+      </div>
+    </div>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadMind Driver - الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-bar">
+      <div class="app-bar-content">
+        <div class="app-logo">LoadMind</div>
+        <div class="page-title">الصفحة الرئيسية</div>
+        <div class="status-indicator">
+          <div class="status-dot"></div>
+          <span class="status-text">متصل</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="main-content">
+      <!-- Welcome Section -->
+      <div class="gradient-bg" style="padding: 24px; border-radius: 16px; margin-bottom: 20px; color: white;">
+        <h2 style="font-size: 24px; margin-bottom: 8px;">مرحبًا، أحمد محمد</h2>
+        <p style="opacity: 0.9;">خطة اليوم جاهزة</p>
+      </div>
+      
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">12</div>
+          <div class="stat-label">عدد الطلبات اليوم</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">5</div>
+          <div class="stat-label">الطلبات المنجزة</div>
+        </div>
+      </div>
+      
+      <!-- Progress Card -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">نسبة الإنجاز</div>
+          <div style="font-weight: bold; color: var(--accent-color);">42%</div>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width: 42%;"></div>
+        </div>
+      </div>
+      
+      <!-- Today's Plan -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">خطة اليوم</div>
+        </div>
+        
+        <div class="list-item">
+          <div class="list-item-content">
+            <div class="list-item-title">الطلب #1234 - شركة التقنية الحديثة</div>
+            <div class="list-item-subtitle">📍 منطقة الصناعية، الرياض</div>
+            <div class="list-item-time">⏰ 09:00 صباحًا</div>
+          </div>
+          <span class="status-chip in-progress">التالي</span>
+        </div>
+        
+        <div class="list-item">
+          <div class="list-item-content">
+            <div class="list-item-title">الطلب #1235 - متجر الأجهزة</div>
+            <div class="list-item-subtitle">📍 حي النخيل، الرياض</div>
+            <div class="list-item-time">⏰ 11:30 صباحًا</div>
+          </div>
+          <span class="status-chip pending">لاحقًا</span>
+        </div>
+        
+        <div class="list-item">
+          <div class="list-item-content">
+            <div class="list-item-title">الطلب #1236 - مركز التوزيع</div>
+            <div class="list-item-subtitle">📍 طريق الملك فهد، الرياض</div>
+            <div class="list-item-time">⏰ 02:00 مساءً</div>
+          </div>
+          <span class="status-chip pending">لاحقًا</span>
+        </div>
+        
+        <div class="list-item">
+          <div class="list-item-content">
+            <div class="list-item-title">الطلب #1237 - مستودع الشمال</div>
+            <div class="list-item-subtitle">📍 حي العليا، الرياض</div>
+            <div class="list-item-time">⏰ 04:30 مساءً</div>
+          </div>
+          <span class="status-chip pending">لاحقًا</span>
+        </div>
+      </div>
+      
+      <!-- Quick Actions -->
+      <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 20px;">
+        <a href="order-details.html" class="btn btn-accent btn-block">بدء الرحلة التالية</a>
+        <a href="map.html" class="btn btn-primary btn-block">عرض الخريطة</a>
+        <button class="btn btn-block" style="background: var(--text-secondary);" onclick="updateProgress()">تحديث الخطة</button>
+      </div>
+    </div>
+    
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="home.html" class="nav-item active">
+        <div class="nav-item-icon">🏠</div>
+        <div class="nav-item-label">الرئيسية</div>
+      </a>
+      <a href="map.html" class="nav-item">
+        <div class="nav-item-icon">🗺️</div>
+        <div class="nav-item-label">الخريطة</div>
+      </a>
+      <a href="notifications.html" class="nav-item">
+        <div class="nav-item-icon">🔔</div>
+        <div class="nav-item-label">الإشعارات</div>
+        <span class="nav-badge">3</span>
+      </a>
+      <a href="chat.html" class="nav-item">
+        <div class="nav-item-icon">💬</div>
+        <div class="nav-item-label">الدردشة</div>
+      </a>
+      <a href="profile.html" class="nav-item">
+        <div class="nav-item-icon">👤</div>
+        <div class="nav-item-label">الملف الشخصي</div>
+      </a>
+    </nav>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+

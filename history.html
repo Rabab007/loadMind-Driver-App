@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadMind Driver - السجل التشغيلي</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-bar">
+      <div class="app-bar-content">
+        <a href="home.html" style="text-decoration: none; color: inherit;">←</a>
+        <div class="page-title">السجل التشغيلي</div>
+        <div style="width: 24px;"></div>
+      </div>
+    </div>
+    
+    <div class="main-content">
+      <!-- Filter Buttons -->
+      <div style="display: flex; gap: 8px; margin-bottom: 20px; overflow-x: auto;">
+        <button class="btn" style="background: var(--accent-color); padding: 8px 16px; font-size: 14px;" onclick="filterHistory('اليوم')">اليوم</button>
+        <button class="btn" style="background: var(--text-secondary); padding: 8px 16px; font-size: 14px;" onclick="filterHistory('هذا الأسبوع')">هذا الأسبوع</button>
+        <button class="btn" style="background: var(--text-secondary); padding: 8px 16px; font-size: 14px;" onclick="filterHistory('هذا الشهر')">هذا الشهر</button>
+        <button class="btn" style="background: var(--text-secondary); padding: 8px 16px; font-size: 14px;" onclick="filterHistory('الكل')">الكل</button>
+      </div>
+      
+      <!-- Timeline -->
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+              <div>
+                <div style="font-weight: 600; font-size: 18px; margin-bottom: 4px;">اليوم - الأحد</div>
+                <div class="text-secondary">15 يناير 2024</div>
+              </div>
+              <span class="status-chip completed">مكتمل</span>
+            </div>
+            <div style="line-height: 2;">
+              <div><strong>عدد الطلبات:</strong> 12 طلب</div>
+              <div><strong>المكتملة:</strong> 12 طلب</div>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+                <span><strong>التقييم:</strong></span>
+                <div class="stars">
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+              <div>
+                <div style="font-weight: 600; font-size: 18px; margin-bottom: 4px;">السبت</div>
+                <div class="text-secondary">14 يناير 2024</div>
+              </div>
+              <span class="status-chip completed">مكتمل</span>
+            </div>
+            <div style="line-height: 2;">
+              <div><strong>عدد الطلبات:</strong> 10 طلبات</div>
+              <div><strong>المكتملة:</strong> 10 طلبات</div>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+                <span><strong>التقييم:</strong></span>
+                <div class="stars">
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star empty">☆</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+              <div>
+                <div style="font-weight: 600; font-size: 18px; margin-bottom: 4px;">الجمعة</div>
+                <div class="text-secondary">13 يناير 2024</div>
+              </div>
+              <span class="status-chip in-progress">جزئي</span>
+            </div>
+            <div style="line-height: 2;">
+              <div><strong>عدد الطلبات:</strong> 14 طلب</div>
+              <div><strong>المكتملة:</strong> 12 طلب</div>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+                <span><strong>التقييم:</strong></span>
+                <div class="stars">
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star empty">☆</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px;">
+              <div>
+                <div style="font-weight: 600; font-size: 18px; margin-bottom: 4px;">الخميس</div>
+                <div class="text-secondary">12 يناير 2024</div>
+              </div>
+              <span class="status-chip completed">مكتمل</span>
+            </div>
+            <div style="line-height: 2;">
+              <div><strong>عدد الطلبات:</strong> 11 طلب</div>
+              <div><strong>المكتملة:</strong> 11 طلب</div>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+                <span><strong>التقييم:</strong></span>
+                <div class="stars">
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                  <span class="star">⭐</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+

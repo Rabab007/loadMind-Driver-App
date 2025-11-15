@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoadMind Driver - تقييم الأداء</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-bar">
+      <div class="app-bar-content">
+        <a href="home.html" style="text-decoration: none; color: inherit;">←</a>
+        <div class="page-title">تقييم الأداء</div>
+        <div style="width: 24px;"></div>
+      </div>
+    </div>
+    
+    <div class="main-content">
+      <!-- Hero Section with Trophy -->
+      <div class="gradient-bg" style="padding: 32px 24px; border-radius: 16px; margin-bottom: 24px; color: white; text-align: center; position: relative; overflow: hidden;">
+        <div style="font-size: 64px; margin-bottom: 16px;">🏆</div>
+        <h2 style="font-size: 24px; margin-bottom: 8px;">سائق الأسبوع</h2>
+        <p style="opacity: 0.9; font-size: 16px;">استمر، أداؤك في تحسن!</p>
+      </div>
+      
+      <!-- KPI Cards -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value" style="color: var(--accent-color);">98%</div>
+          <div class="stat-label">معدل الالتزام بالمواعيد</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" style="color: var(--primary-color);">47</div>
+          <div class="stat-label">الطلبات المكتملة هذا الأسبوع</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" style="color: var(--success-color);">5 دقائق</div>
+          <div class="stat-label">متوسط وقت التأخير</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" style="color: var(--warning-color);">4.8</div>
+          <div class="stat-label">تقييم العملاء</div>
+          <div class="stars" style="justify-content: center; margin-top: 4px;">
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Progress Charts -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">معدل الالتزام بالمواعيد</div>
+        </div>
+        <div style="margin-top: 16px;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+            <span>هذا الأسبوع</span>
+            <span style="font-weight: bold; color: var(--accent-color);">98%</span>
+          </div>
+          <div class="progress-bar" style="height: 20px; border-radius: 10px;">
+            <div class="progress-fill" style="width: 98%; border-radius: 10px; background: linear-gradient(90deg, var(--accent-color) 0%, #00a085 100%);"></div>
+          </div>
+        </div>
+        <div style="margin-top: 16px;">
+          <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+            <span>الأسبوع الماضي</span>
+            <span style="font-weight: bold;">95%</span>
+          </div>
+          <div class="progress-bar" style="height: 20px; border-radius: 10px;">
+            <div class="progress-fill" style="width: 95%; border-radius: 10px; background: var(--text-secondary);"></div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Weekly Stats -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">إحصائيات الأسبوع</div>
+        </div>
+        <div style="line-height: 2.5;">
+          <div style="display: flex; justify-content: space-between;">
+            <span>إجمالي الطلبات:</span>
+            <span style="font-weight: bold;">47 طلب</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span>المكتملة:</span>
+            <span style="font-weight: bold; color: var(--success-color);">47 طلب</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span>المؤجلة:</span>
+            <span style="font-weight: bold; color: var(--warning-color);">0 طلب</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span>متوسط الوقت لكل طلب:</span>
+            <span style="font-weight: bold;">45 دقيقة</span>
+          </div>
+          <div style="display: flex; justify-content: space-between;">
+            <span>المسافة المقطوعة:</span>
+            <span style="font-weight: bold;">320 كم</span>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Achievements -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">الإنجازات</div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px;">
+          <div style="flex: 1; min-width: 100px; text-align: center; padding: 16px; background: var(--bg-color); border-radius: 12px;">
+            <div style="font-size: 32px; margin-bottom: 8px;">🔥</div>
+            <div style="font-weight: 600; font-size: 14px;">سلسلة 7 أيام</div>
+          </div>
+          <div style="flex: 1; min-width: 100px; text-align: center; padding: 16px; background: var(--bg-color); border-radius: 12px;">
+            <div style="font-size: 32px; margin-bottom: 8px;">⭐</div>
+            <div style="font-weight: 600; font-size: 14px;">تقييم 5 نجوم</div>
+          </div>
+          <div style="flex: 1; min-width: 100px; text-align: center; padding: 16px; background: var(--bg-color); border-radius: 12px;">
+            <div style="font-size: 32px; margin-bottom: 8px;">⚡</div>
+            <div style="font-weight: 600; font-size: 14px;">سرعة التسليم</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <script src="main.js"></script>
+</body>
+</html>
+
